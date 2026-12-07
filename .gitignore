@@ -1,0 +1,16 @@
+# Entornos
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Datos pesados o sensibles
+data/raw/*
+!data/raw/README.md
+*.duckdb
+*.duckdb.wal
+*.parquet
+# Sistema
+.DS_Store
+Thumbs.db
+.env
